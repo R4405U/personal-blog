@@ -4,3 +4,9 @@
 [submodule "themes/Vintage Web"]
 	path = themes/Vintage Web
 	url = https://github.com/meimakes/vintage-web-hugo-theme.git
+[submodule "xmin"]
+	path = xmin
+	url = https://github.com/yihui/hugo-xmin.git
+[submodule "themes/xmin"]
+	path = themes/xmin
+	url = https://github.com/yihui/hugo-xmin.git
